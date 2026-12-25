@@ -76,6 +76,11 @@ spec:
                 secretKeyRef:
                   name: singhsabha-secret
                   key: TURNSTILE_SECRET_KEY
+            - name: STRIPE_WEBHOOK_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: singhsabha-secret
+                  key: STRIPE_WEBHOOK_SECRET
             - name: PHX_HOST
               value: "singhsabha.net"
             - name: PHX_SERVER
